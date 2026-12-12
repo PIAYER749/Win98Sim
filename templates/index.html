@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Windows 98</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/win98.css') }}">
+</head>
+<body>
+
+  <!-- ============ 开机画面 ============ -->
+  <div id="boot">
+    <div class="boot-inner">
+      <div class="boot-logo">
+        <div class="boot-flag" id="bootFlag"></div>
+        <div class="boot-text">
+          <div class="boot-ms">Microsoft</div>
+          <div class="boot-win">Windows <span>98</span></div>
+        </div>
+      </div>
+      <div class="boot-bar"><div class="boot-bar-fill"></div></div>
+      <div class="boot-hint">正在启动 Windows 98 模拟器…（按任意键跳过）</div>
+    </div>
+  </div>
+
+  <!-- ============ 桌面 ============ -->
+  <div id="desktop">
+    <div id="icons"></div>
+    <div id="windows"></div>
+    <div id="startmenu"></div>
+
+    <div id="taskbar">
+      <button id="startbtn" class="start-btn">
+        <span class="start-flag" id="startFlag"></span><span>开始</span>
+      </button>
+      <div id="tasks"></div>
+      <div class="tray">
+        <span class="tray-ico" id="trayIco"></span>
+        <span class="tray-clock" id="clock">--:--</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 关机画面 ============ -->
+  <div id="shutdown" class="hidden">
+    <div class="sd-text">现在可以安全地<br>关闭计算机了。</div>
+    <button class="btn" id="rebootBtn">重新启动</button>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/desktop.js') }}"></script>
+</body>
+</html>
